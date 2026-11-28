@@ -8,6 +8,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
+
     <!-- Header Fixo -->
     <header class="header-fixo">
         <nav class="navbar">
@@ -15,6 +16,7 @@
                 <span class="logo-icon">🦊</span>
                 <h2>Nicojoshii</h2>
             </div>
+            <!-- NAV CORRIGIDO: ordem = início > sobre > obras > estatísticas > contato -->
             <ul class="nav-links">
                 <li><a href="#inicio">Início</a></li>
                 <li><a href="#sobre">Sobre</a></li>
@@ -23,93 +25,155 @@
                 <li><a href="#contato">Contato</a></li>
             </ul>
             <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
+                <span></span><span></span><span></span>
             </div>
         </nav>
     </header>
 
     <!-- Seção Hero -->
     <section id="inicio" class="hero">
-        <div class="hero-background">
-            <div class="fox-silhouette fox-1"></div>
-            <div class="fox-silhouette fox-2"></div>
-            <div class="fox-silhouette fox-3"></div>
+
+        <!-- Camadas de fundo animadas -->
+        <div class="hero-bg-layer hero-bg-1"></div>
+        <div class="hero-bg-layer hero-bg-2"></div>
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        <div class="hero-orb hero-orb-3"></div>
+
+        <!-- Partículas flutuantes de fundo -->
+        <div class="hero-particles">
+            <span class="hp" style="left:5%;animation-delay:0s;animation-duration:8s">✨</span>
+            <span class="hp" style="left:15%;animation-delay:1.5s;animation-duration:10s">🌟</span>
+            <span class="hp" style="left:28%;animation-delay:3s;animation-duration:7s">💫</span>
+            <span class="hp" style="left:42%;animation-delay:0.5s;animation-duration:9s">⭐</span>
+            <span class="hp" style="left:58%;animation-delay:2s;animation-duration:11s">✨</span>
+            <span class="hp" style="left:72%;animation-delay:4s;animation-duration:8s">🌟</span>
+            <span class="hp" style="left:85%;animation-delay:1s;animation-duration:9s">💫</span>
+            <span class="hp" style="left:93%;animation-delay:3.5s;animation-duration:7s">⭐</span>
         </div>
+
         <div class="container">
             <div class="hero-content">
                 <div class="hero-text">
-                    <span class="hero-badge">🦊 Escritora • Criadora de Universos</span>
-                    <h1 class="hero-title">Nicojoshii</h1>
-                    <p class="hero-subtitle">Criando mundos onde o impossível se torna real.</p>
-                    <p class="hero-description">Autora especializada em fanfics que exploram as profundezas das emoções humanas. Cada história é uma jornada única que conecta corações através de narrativas cinematográficas e personagens que respiram vida própria.</p>
+
+                    <!-- Linha de crédito animada -->
+                    <div class="hero-eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        <span>Escritora · Criadora de Universos · Autora BL</span>
+                        <span class="eyebrow-dot"></span>
+                    </div>
+
+                    <!-- Nome principal -->
+                    <h1 class="hero-title">
+                        <span class="hero-title-fox">🦊</span>
+                        <span class="hero-title-name">Nicojoshii</span>
+                    </h1>
+
+                    <!-- Tagline com destaque -->
+                    <p class="hero-subtitle">
+                        Criando mundos onde o
+                        <span class="hero-highlight">impossível</span>
+                        se torna real.
+                    </p>
+
+                    <p class="hero-description">
+                        Especialista em narrativas <strong>cinematográficas</strong> que transformam sentimentos em cenas — onde cada personagem respira, cada cena pulsa e cada história fica marcada pra sempre.
+                    </p>
+
+                    <!-- Stats com ícone e linha separadora -->
                     <div class="hero-stats">
                         <div class="stat-item">
+                            <span class="stat-icon">📖</span>
                             <span class="stat-number">350K+</span>
                             <span class="stat-label">Leitores</span>
                         </div>
+                        <div class="stat-divider"></div>
                         <div class="stat-item">
+                            <span class="stat-icon">📚</span>
                             <span class="stat-number">7</span>
                             <span class="stat-label">Obras</span>
                         </div>
+                        <div class="stat-divider"></div>
                         <div class="stat-item">
+                            <span class="stat-icon">💜</span>
+                            <span class="stat-number">35K+</span>
+                            <span class="stat-label">Curtidas</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-icon">👥</span>
                             <span class="stat-number">4.37K</span>
                             <span class="stat-label">Seguidores</span>
                         </div>
                     </div>
+
+                    <!-- Botões -->
                     <div class="hero-buttons">
-                        <a href="#obras" class="btn-primary">Explorar Obras</a>
-                        <a href="#contato" class="btn-secondary">Conectar-se</a>
+                        <a href="#obras" class="btn-primary">
+                            <span>📖 Explorar Obras</span>
+                        </a>
+                        <a href="#contato" class="btn-secondary">
+                            <span>🔗 Conectar-se</span>
+                        </a>
                     </div>
+
+                    <!-- Plataformas -->
+                    <div class="hero-platforms">
+                        <span class="platform-label">Me encontre em:</span>
+                        <a href="https://www.wattpad.com/user/nicojoshii" target="_blank" class="platform-chip">📚 Wattpad</a>
+                        <a href="https://www.instagram.com/writer_n1co/" target="_blank" class="platform-chip">📷 Instagram</a>
+                        <a href="https://www.tiktok.com/@nicojoshi" target="_blank" class="platform-chip">🎵 TikTok</a>
+                    </div>
+
                 </div>
+
                 <div class="hero-visual">
                     <div class="stories-carousel">
                         <div class="carousel-container">
                             <div class="carousel-track">
-                                <div class="carousel-item active" data-story="Eros Phobia | Sunki">
+                                <div class="carousel-item active">
                                     <img src="https://img.wattpad.com/cover/401377655-256-k626210.jpg" alt="Eros Phobia | Sunki" class="story-cover">
                                     <div class="story-info">
                                         <h4>Eros Phobia | Sunki</h4>
                                         <p>Sunki • Romance</p>
                                     </div>
                                 </div>
-                                <div class="carousel-item" data-story="The False Sunoo Lover">
+                                <div class="carousel-item">
                                     <img src="https://img.wattpad.com/cover/324003680-100-k474511.jpg" alt="The False Sunoo Lover | Sunki" class="story-cover">
                                     <div class="story-info">
                                         <h4>The False Sunoo Lover</h4>
                                         <p>Sunki • Romance</p>
                                     </div>
                                 </div>
-                                <div class="carousel-item" data-story="Come 2 Me">
+                                <div class="carousel-item">
                                     <img src="https://img.wattpad.com/cover/366517295-144-k405558.jpg" alt="Come 2 Me | Sunki" class="story-cover">
                                     <div class="story-info">
                                         <h4>Come 2 Me</h4>
                                         <p>Sunki • Comédia Romântica</p>
                                     </div>
                                 </div>
-                                <div class="carousel-item" data-story="I Want To Kiss You Everyday">
+                                <div class="carousel-item">
                                     <img src="https://img.wattpad.com/cover/309628483-144-k548940.jpg" alt="I Want To Kiss You Everyday | Sunki" class="story-cover">
                                     <div class="story-info">
                                         <h4>I Want To Kiss You Everyday</h4>
                                         <p>Sunki • Amizade</p>
                                     </div>
                                 </div>
-                                <div class="carousel-item" data-story="Being the Villain of Haven Valley">
+                                <div class="carousel-item">
                                     <img src="https://img.wattpad.com/cover/369989777-144-k309107.jpg" alt="Being the Villain of Haven Valley | Sunki" class="story-cover">
                                     <div class="story-info">
                                         <h4>Being the Villain of Haven Valley</h4>
                                         <p>Sunki • Fantasia</p>
                                     </div>
                                 </div>
-                                <div class="carousel-item" data-story="24 Day: O Silêncio Da Primeira Vez">
+                                <div class="carousel-item">
                                     <img src="https://img.wattpad.com/cover/328571686-144-k631642.jpg" alt="24 Day: O Silêncio Da Primeira Vez | Sunki" class="story-cover">
                                     <div class="story-info">
                                         <h4>24 Day: O Silêncio Da Primeira Vez</h4>
                                         <p>Sunki • Fantasia</p>
                                     </div>
                                 </div>
-                                <div class="carousel-item" data-story="Âmago">
+                                <div class="carousel-item">
                                     <img src="https://img.wattpad.com/cover/359282257-144-k879174.jpg" alt="Âmago | Jakehoon" class="story-cover">
                                     <div class="story-info">
                                         <h4>Âmago</h4>
@@ -131,6 +195,13 @@
                 </div>
             </div>
         </div>
+
+        <!-- Scroll indicator -->
+        <div class="hero-scroll-indicator">
+            <span>Role para explorar</span>
+            <div class="scroll-arrow"></div>
+        </div>
+
     </section>
 
     <!-- Seção Sobre -->
@@ -139,57 +210,42 @@
             <div class="section-header">
                 <span class="section-badge">🦊 Sobre a Autora</span>
                 <h2 class="section-title">Uma Jornada Criativa</h2>
+                <div class="section-divider"></div>
                 <p class="section-description">Descubra a história por trás das palavras</p>
             </div>
-
             <div class="sobre-content">
                 <div class="sobre-text">
                     <div class="text-block">
                         <h3>🌟 Paixão pela Escrita</h3>
-                        <p>Quando comecei a escrever, não esperava que fosse algo que me traria retorno. Sempre fui alguém de imaginação fértil, embora isso tenha se tornado mais perceptível a partir do momento em que passei a registrar minhas ideias em palavras. Escrever não é exatamente uma grande paixão, mas é algo que eu faço como uma parte inevitável de mim. Eu gosto de dramas, gosto de roteiros profundos, plots complexos e mirabolantes, ou apenas algo simples mas com um bom desenvolvimento e com a própria essência — sinto como se fosse um desperdício não mostrar ao mundo algo tão incrível. Eu vejo a escrita e a leitura como entretenimento, como um bom filme em que você se vê preso em todos os elementos, se identifica com os personagens, chora e comemora conquistas por pessoas que você ao menos conhece; tão bom que irá ficar marcado dentro de você para o resto da vida, das mensagens presentes nele, e principalmente na qualidade. Minhas histórias são conhecidas por haver personagens identificáveis e que principalmente sentem muito, e é assim que eu me sinto e enxergo um bom drama. Ser capaz de me colocar na carcaça de alguém fictício, que me gera uma empatia genuína e emoções que senti ou não sentiria com tanta facilidade.</p>
+                        <p>Quando comecei a escrever, não esperava que fosse algo que me traria retorno. Sempre fui alguém de imaginação fértil, embora isso tenha se tornado mais perceptível a partir do momento em que passei a registrar minhas ideias em palavras. Escrever não é exatamente uma grande paixão, mas é algo que eu faço como uma parte inevitável de mim. Eu gosto de dramas, gosto de roteiros profundos, plots complexos e mirabolantes, ou apenas algo simples mas com um bom desenvolvimento e com a própria essência — sinto como se fosse um desperdício não mostrar ao mundo algo tão incrível.</p>
                     </div>
-
                     <div class="text-block">
                         <h3>🦊 Estilo Único</h3>
-                        <p>Meu estilo de escrita parte exatamente desse ponto, eu enxergo como entretenimento. Isso é muito refletido na minha narração. Incialmente, havia muita insegurança sobre esse tópico, realmente não gostava da forma que minha forma de escrever parecia menos poética que as demais, eu escrevo de maneira muito "visual", é assim que imagino. Quando escrevo, penso como se fosse um filme ou série bem produzido, imagino tudo perfeitamente. A cinegrafia, flashs de câmera, posicionamento dos personagens, trilha sonora, consequentemente, minha escrita se torna descritiva, os personagens demonstram muito mais com o corpo e expressões do que em versos poéticos. Esse tipo de escrita é chamada de "Cinematográfica", ela é dramática como uma obra de cinema.</p>
+                        <p>Meu estilo de escrita parte exatamente desse ponto, eu enxergo como entretenimento. Quando escrevo, penso como se fosse um filme ou série bem produzido, imagino tudo perfeitamente. A cinegrafia, flashs de câmera, posicionamento dos personagens, trilha sonora — consequentemente, minha escrita se torna descritiva. Esse tipo de escrita é chamada de "Cinematográfica", ela é dramática como uma obra de cinema.</p>
                     </div>
-
                     <div class="text-block">
                         <h3>🌍 Comunidade Global</h3>
                         <p>Com leitores espalhados pelo mundo todo, ela criou uma comunidade vibrante de fãs que não apenas consomem suas histórias, mas participam ativamente de discussões e compartilham suas próprias interpretações.</p>
                     </div>
                 </div>
-
                 <div class="conquistas-card">
                     <h3>🏆 Principais Conquistas</h3>
                     <div class="conquistas-grid">
                         <div class="conquista-item">
                             <span class="conquista-icon">📖</span>
-                            <div>
-                                <h4>350K+ Leitores</h4>
-                                <p>Base fiel no Wattpad</p>
-                            </div>
+                            <div><h4>350K+ Leitores</h4><p>Base fiel no Wattpad</p></div>
                         </div>
                         <div class="conquista-item">
                             <span class="conquista-icon">👁️</span>
-                            <div>
-                                <h4>35K+ Favoritaram as histórias</h4>
-                                <p>Histórias populares</p>
-                            </div>
+                            <div><h4>35K+ Favoritaram</h4><p>Histórias populares</p></div>
                         </div>
                         <div class="conquista-item">
                             <span class="conquista-icon">❤️</span>
-                            <div>
-                                <h4>Comunidade Ativa</h4>
-                                <p>Fãs engajados</p>
-                            </div>
+                            <div><h4>Comunidade Ativa</h4><p>Fãs engajados</p></div>
                         </div>
                         <div class="conquista-item">
                             <span class="conquista-icon">🌟</span>
-                            <div>
-                                <h4>Reconhecimento</h4>
-                                <p>Na comunidade geral</p>
-                            </div>
+                            <div><h4>Reconhecimento</h4><p>Na comunidade geral</p></div>
                         </div>
                     </div>
                 </div>
@@ -197,24 +253,247 @@
         </div>
     </section>
 
-    <!-- Seção Estatísticas -->
+    <!-- ===== OBRAS (antes de Estatísticas — ordem corrigida) ===== -->
+    <section id="obras" class="obras">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">📖 Portfolio</span>
+                <h2 class="section-title">Minhas Obras</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Cada história é uma nova aventura</p>
+            </div>
+
+            <div class="obras-grid-completa">
+
+                <!-- Obra 1 -->
+                <div class="obra-card-completa">
+                    <div class="obra-capa-container">
+                        <img src="https://img.wattpad.com/cover/401377655-256-k626210.jpg" alt="Eros Phobia | Sunki" class="obra-capa-img">
+                        <span class="obra-status-badge finalizada">Finalizada</span>
+                    </div>
+                    <div class="obra-corpo">
+                        <div class="obra-tags">
+                            <span class="tag-genre">BL · FANFIC</span>
+                            <span class="tag-year">Set–Out 2025</span>
+                        </div>
+                        <h3 class="obra-titulo">Eros Phobia <span class="obra-ship">| Sunki</span></h3>
+                        <p class="obra-extra">📚 Livro físico — Editora SINGULARITY</p>
+                        <div class="obra-stats-row">
+                            <span>👁 6.13K</span>
+                            <span>💖 938</span>
+                            <span>📖 6 caps</span>
+                        </div>
+                        <div class="obra-sinopse">
+                            <p>Kim Sunoo, um príncipe de espírito libertino e mimado, nutre uma grande obsessão por um belo cavaleiro real do império. Com auxílio de consultas no tarot, busca ativamente conquistar sua paixão e vencer a guerra do amor!</p>
+                        </div>
+                        <div class="obra-temas">
+                            <span>👑 Realeza</span>
+                            <span>🎴 Tarô</span>
+                            <span>💘 Obsessão</span>
+                            <span>✨ Fantasia</span>
+                        </div>
+                        <a href="https://www.wattpad.com/story/401377655-eros-phobia-sunki" target="_blank" class="btn-obra">Ler no Wattpad →</a>
+                    </div>
+                </div>
+
+                <!-- Obra 2 -->
+                <div class="obra-card-completa">
+                    <div class="obra-capa-container">
+                        <img src="https://img.wattpad.com/cover/324003680-100-k474511.jpg" alt="The False Sunoo Lover" class="obra-capa-img">
+                        <span class="obra-status-badge finalizada">Finalizada</span>
+                    </div>
+                    <div class="obra-corpo">
+                        <div class="obra-tags">
+                            <span class="tag-genre">BL · FANFIC</span>
+                            <span class="tag-year">Abr 2023 – Jan 2024</span>
+                        </div>
+                        <h3 class="obra-titulo">The False Sunoo Lover <span class="obra-ship">| Sunki</span></h3>
+                        <p class="obra-extra">📚 Em breve livro físico — Editora Singularity</p>
+                        <div class="obra-stats-row">
+                            <span>👁 263K</span>
+                            <span>💖 18.0K</span>
+                            <span>📖 17 caps</span>
+                        </div>
+                        <div class="obra-sinopse">
+                            <p>Sunoo mente que tem um namorado secreto, mas quando pressionado em live alguém entra em cena — e Nishimura Riki passa a ser conhecido como seu atual namorado.</p>
+                        </div>
+                        <div class="obra-temas">
+                            <span>🎭 Fake Dating</span>
+                            <span>📱 Redes Sociais</span>
+                            <span>💞 Amizade→Amor</span>
+                        </div>
+                        <a href="https://www.wattpad.com/story/324003680-the-false-sunoo-lover-sunki" target="_blank" class="btn-obra">Ler no Wattpad →</a>
+                    </div>
+                </div>
+
+                <!-- Obra 3 -->
+                <div class="obra-card-completa">
+                    <div class="obra-capa-container">
+                        <img src="https://img.wattpad.com/cover/366517295-144-k405558.jpg" alt="Come 2 Me | Sunki" class="obra-capa-img">
+                        <span class="obra-status-badge andamento">Em andamento</span>
+                    </div>
+                    <div class="obra-corpo">
+                        <div class="obra-tags">
+                            <span class="tag-genre">BL · Romance</span>
+                            <span class="tag-year">Desde Abr 2024</span>
+                        </div>
+                        <h3 class="obra-titulo">Come 2 Me <span class="obra-ship">| Sunki</span></h3>
+                        <div class="obra-stats-row">
+                            <span>👁 204K</span>
+                            <span>💖 17.9K</span>
+                            <span>📖 27 caps</span>
+                        </div>
+                        <div class="obra-sinopse">
+                            <p>Riki, herdeiro rico e frio, inventa uma mentira para fugir de um casamento arranjado: "Eu sou GAY!" — mas seus pais aceitam e passam a apresentar homens a ele.</p>
+                        </div>
+                        <div class="obra-temas">
+                            <span>😂 Comédia</span>
+                            <span>👨‍👩‍👦 Família</span>
+                            <span>🏳️‍🌈 Descoberta</span>
+                        </div>
+                        <a href="https://www.wattpad.com/story/366517295-come-2-me-sunki" target="_blank" class="btn-obra">Ler no Wattpad →</a>
+                    </div>
+                </div>
+
+                <!-- Obra 4 -->
+                <div class="obra-card-completa">
+                    <div class="obra-capa-container">
+                        <img src="https://img.wattpad.com/cover/309628483-144-k548940.jpg" alt="I Want To Kiss You Everyday" class="obra-capa-img">
+                        <span class="obra-status-badge finalizada">One-shot</span>
+                    </div>
+                    <div class="obra-corpo">
+                        <div class="obra-tags">
+                            <span class="tag-genre">Amizade · Descoberta</span>
+                            <span class="tag-year">Jun 2022</span>
+                        </div>
+                        <h3 class="obra-titulo">I Want To Kiss You Everyday <span class="obra-ship">| Sunki</span></h3>
+                        <div class="obra-stats-row">
+                            <span>👁 37.4K</span>
+                            <span>💖 3.12K</span>
+                            <span>📖 8 caps</span>
+                        </div>
+                        <div class="obra-sinopse">
+                            <p>Ni-ki e Sunoo inventam um jogo onde usam cada ocasião como desculpa para trocar beijos. O que era só um experimento começa a significar algo muito maior.</p>
+                        </div>
+                        <div class="obra-temas">
+                            <span>🫂 Friends to Lovers</span>
+                            <span>🌸 Tensão Suave</span>
+                            <span>💫 Sentimentos</span>
+                        </div>
+                        <a href="https://www.wattpad.com/story/309628483-i-want-to-kiss-you-everyday-sunki-fic" target="_blank" class="btn-obra">Ler no Wattpad →</a>
+                    </div>
+                </div>
+
+                <!-- Obra 5 -->
+                <div class="obra-card-completa">
+                    <div class="obra-capa-container">
+                        <img src="https://img.wattpad.com/cover/369989777-144-k309107.jpg" alt="Being the Villain of Haven Valley" class="obra-capa-img">
+                        <span class="obra-status-badge andamento">Em andamento</span>
+                    </div>
+                    <div class="obra-corpo">
+                        <div class="obra-tags">
+                            <span class="tag-genre">BL · Fantasia</span>
+                            <span class="tag-year">Desde Set 2024</span>
+                        </div>
+                        <h3 class="obra-titulo">Being the Villain of Haven Valley <span class="obra-ship">| Sunki</span></h3>
+                        <div class="obra-stats-row">
+                            <span>👁 10.5K</span>
+                            <span>💖 1.11K</span>
+                            <span>📖 6 caps</span>
+                        </div>
+                        <div class="obra-sinopse">
+                            <p>Ni-ki desmaia de exaustão e acorda dentro do jogo de fazenda que tanto ama — mas como o vilão que todos odeiam. Sistema reiniciado. Missão: sobreviver sendo o malvão.</p>
+                        </div>
+                        <div class="obra-temas">
+                            <span>🎮 Isekai</span>
+                            <span>🌾 Fazenda</span>
+                            <span>😈 Anti-vilão</span>
+                            <span>🎲 RPG</span>
+                        </div>
+                        <a href="https://www.wattpad.com/story/369989777-being-the-villain-of-haven-valley-sunki" target="_blank" class="btn-obra">Ler no Wattpad →</a>
+                    </div>
+                </div>
+
+                <!-- Obra 6 -->
+                <div class="obra-card-completa">
+                    <div class="obra-capa-container">
+                        <img src="https://img.wattpad.com/cover/328571686-144-k631642.jpg" alt="24 Day: O Silêncio Da Primeira Vez" class="obra-capa-img">
+                        <span class="obra-status-badge pausa">Em pausa</span>
+                    </div>
+                    <div class="obra-corpo">
+                        <div class="obra-tags">
+                            <span class="tag-genre">BL · Fantasia</span>
+                            <span class="tag-year">Jun 2023</span>
+                        </div>
+                        <h3 class="obra-titulo">24 Day: O Silêncio Da Primeira Vez <span class="obra-ship">| Sunki</span></h3>
+                        <div class="obra-stats-row">
+                            <span>👁 6.38K</span>
+                            <span>💖 623</span>
+                            <span>📖 7 caps</span>
+                        </div>
+                        <div class="obra-sinopse">
+                            <p>Em um mundo de cultivo, dois clãs rivais são amaldiçoados. No seu aniversário de 17 anos, Kim Sunoo se vê casando com um Nishimura — seu maior inimigo.</p>
+                        </div>
+                        <div class="obra-temas">
+                            <span>⚔️ Wuxia</span>
+                            <span>💍 Casamento Arranjado</span>
+                            <span>🌙 Maldição</span>
+                        </div>
+                        <a href="https://www.wattpad.com/story/328571686-24-day-o-sil%C3%AAncio-da-primeira-vez-sunki" target="_blank" class="btn-obra">Ler no Wattpad →</a>
+                    </div>
+                </div>
+
+                <!-- Obra 7 -->
+                <div class="obra-card-completa">
+                    <div class="obra-capa-container">
+                        <img src="https://img.wattpad.com/cover/359282257-144-k879174.jpg" alt="Âmago | Jakehoon" class="obra-capa-img">
+                        <span class="obra-status-badge andamento">Em andamento</span>
+                    </div>
+                    <div class="obra-corpo">
+                        <div class="obra-tags">
+                            <span class="tag-genre">Romance · Drama</span>
+                            <span class="tag-year">Desde Jan 2024</span>
+                        </div>
+                        <h3 class="obra-titulo">Âmago <span class="obra-ship">| Jakehoon</span></h3>
+                        <div class="obra-stats-row">
+                            <span>👁 2.8K</span>
+                            <span>💖 206</span>
+                            <span>📖 2 caps</span>
+                        </div>
+                        <div class="obra-sinopse">
+                            <p>Park Sunghoon, em dor por decepções amorosas, recebe o ombro amigo de Sim Jaeyun. Uma noite de consolo transforma anos de amizade em algo cheio de benefícios — e sentimentos escondidos.</p>
+                        </div>
+                        <div class="obra-temas">
+                            <span>🥂 Amigos c/ Benefícios</span>
+                            <span>💔 Dor e Cura</span>
+                            <span>🎭 Drama</span>
+                        </div>
+                        <a href="https://www.wattpad.com/story/359282257-%C3%A2mago-jakehoon" target="_blank" class="btn-obra">Ler no Wattpad →</a>
+                    </div>
+                </div>
+
+            </div><!-- /obras-grid-completa -->
+        </div>
+    </section>
+
+    <!-- ===== ESTATÍSTICAS (depois de Obras) ===== -->
     <section id="estatisticas" class="estatisticas">
         <div class="container">
             <div class="section-header">
                 <span class="section-badge">📊 Analytics Profissionais</span>
-                <h2 class="section-title">Impacto Mensurável e Novidades</h2>
-                <p class="section-description">Dados reais e informações que demonstram o alcance e engajamento das obra da Nicojoshii literária</p>
+                <h2 class="section-title">Impacto Mensurável</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Dados reais que demonstram o alcance e engajamento das obras da Nicojoshii</p>
             </div>
 
-            <!-- Dashboard Principal -->
             <div class="stats-dashboard">
                 <div class="dashboard-hero">
                     <div class="hero-metric-card premium-hover">
                         <div class="particles-container">
-                            <div class="particle" style="left: 15%; animation-delay: 0s;"></div>
-                            <div class="particle" style="left: 35%; animation-delay: 1s;"></div>
-                            <div class="particle" style="left: 65%; animation-delay: 2s;"></div>
-                            <div class="particle" style="left: 85%; animation-delay: 3s;"></div>
+                            <div class="particle" style="left:15%;animation-delay:0s;"></div>
+                            <div class="particle" style="left:35%;animation-delay:1s;"></div>
+                            <div class="particle" style="left:65%;animation-delay:2s;"></div>
+                            <div class="particle" style="left:85%;animation-delay:3s;"></div>
                         </div>
                         <div class="metric-visual">
                             <div class="metric-icon">🏆</div>
@@ -232,25 +511,24 @@
                             </div>
                             <div class="metric-label">Novidades</div>
                             <div class="metric-growth">
-                                <span class="growth-indicator">↗️ Lancamento do livro de Eros Phobia | Sunki </span>
-                                <span class="growth-period">Fic que teve livro fisico lançado no mês de abril.</span>
+                                <span class="growth-indicator">↗️ Lançamento do livro de Eros Phobia | Sunki</span>
+                                <span class="growth-period">Fic que teve livro físico lançado em abril.</span>
                             </div>
                             <div class="metric-details">
                                 <span>📈 Crescimento orgânico sustentado</span>
-                                <span>🌍 Audiência em grande escala.</span>
+                                <span>🌍 Audiência em grande escala</span>
                                 <span>⭐ 4.9/5 avaliação média</span>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- KPIs Principais -->
                 <div class="kpi-grid">
                     <div class="kpi-card engagement premium-hover">
                         <div class="particles-container">
-                            <div class="particle" style="left: 10%; animation-delay: 0s;"></div>
-                            <div class="particle" style="left: 50%; animation-delay: 2s;"></div>
-                            <div class="particle" style="left: 80%; animation-delay: 4s;"></div>
+                            <div class="particle" style="left:10%;animation-delay:0s;"></div>
+                            <div class="particle" style="left:50%;animation-delay:2s;"></div>
+                            <div class="particle" style="left:80%;animation-delay:4s;"></div>
                         </div>
                         <div class="kpi-header">
                             <div class="kpi-icon">💝</div>
@@ -264,14 +542,8 @@
                                 <span class="metric-desc">Taxa de aprovação</span>
                             </div>
                             <div class="kpi-breakdown">
-                                <div class="breakdown-item">
-                                    <span class="breakdown-label">Comentários</span>
-                                    <span class="breakdown-value">10K+</span>
-                                </div>
-                                <div class="breakdown-item">
-                                    <span class="breakdown-label">Compartilhamentos</span>
-                                    <span class="breakdown-value">5K+</span>
-                                </div>
+                                <div class="breakdown-item"><span class="breakdown-label">Comentários</span><span class="breakdown-value">10K+</span></div>
+                                <div class="breakdown-item"><span class="breakdown-label">Compartilhamentos</span><span class="breakdown-value">5K+</span></div>
                             </div>
                         </div>
                     </div>
@@ -289,14 +561,8 @@
                                 <span class="metric-desc">350K+</span>
                             </div>
                             <div class="kpi-breakdown">
-                                <div class="breakdown-item">
-                                    <span class="breakdown-label">Favoritos história </span>
-                                    <span class="breakdown-value">35K+</span>
-                                </div>
-                                <div class="breakdown-item">
-                                    <span class="breakdown-label">Novos/mês</span>
-                                    <span class="breakdown-value">1K+</span>
-                                </div>
+                                <div class="breakdown-item"><span class="breakdown-label">Favoritos história</span><span class="breakdown-value">35K+</span></div>
+                                <div class="breakdown-item"><span class="breakdown-label">Novos/mês</span><span class="breakdown-value">1K+</span></div>
                             </div>
                         </div>
                     </div>
@@ -314,45 +580,29 @@
                                 <span class="metric-desc">Palavras escritas</span>
                             </div>
                             <div class="kpi-breakdown">
-                                <div class="breakdown-item">
-                                    <span class="breakdown-label">Em andamento</span>
-                                    <span class="breakdown-value">2</span>
-                                </div>
-                                <div class="breakdown-item">
-                                    <span class="breakdown-label">Em hiatsu</span>
-                                    <span class="breakdown-value">3</span>
-                                </div>
+                                <div class="breakdown-item"><span class="breakdown-label">Em andamento</span><span class="breakdown-value">2</span></div>
+                                <div class="breakdown-item"><span class="breakdown-label">Em hiatus</span><span class="breakdown-value">3</span></div>
                             </div>
                         </div>
                     </div>
 
-                <!-- Métricas Avançadas -->
-
-                <div class="metric-card performance">
-                    <div class="metric-header">
-                        <span class="metric-title">Performance por História</span>
-                        <span class="metric-icon">📈</span>
-                    </div>
-                    <div class="performance-list">
-                        <div class="performance-item">
-                            <div class="perf-story">The False Sunoo Lover | Sunki</div>
-                            <div class="perf-metrics">
-                                <span class="perf-readers">262K leitores</span>
-                                <span class="perf-rating">⭐ 18.8K</span>
-                            </div>
+                    <div class="metric-card performance">
+                        <div class="metric-header">
+                            <span class="metric-title">Performance por História</span>
+                            <span class="metric-icon">📈</span>
                         </div>
-                        <div class="performance-item">
-                            <div class="perf-story">Come 2 Me | Sunki</div>
-                            <div class="perf-metrics">
-                                <span class="perf-readers">203K leitores</span>
-                                <span class="perf-rating">⭐ 17.8K</span>
+                        <div class="performance-list">
+                            <div class="performance-item">
+                                <div class="perf-story">The False Sunoo Lover | Sunki</div>
+                                <div class="perf-metrics"><span class="perf-readers">263K leitores</span><span class="perf-rating">⭐ 18.8K</span></div>
                             </div>
-                        </div>
-                        <div class="performance-item">
-                            <div class="perf-story">I Want To Kiss You Everyday | Sunki</div>
-                            <div class="perf-metrics">
-                                <span class="perf-readers">37.4K leitores</span>
-                                <span class="perf-rating">⭐ 3.11K</span>
+                            <div class="performance-item">
+                                <div class="perf-story">Come 2 Me | Sunki</div>
+                                <div class="perf-metrics"><span class="perf-readers">204K leitores</span><span class="perf-rating">⭐ 17.8K</span></div>
+                            </div>
+                            <div class="performance-item">
+                                <div class="perf-story">I Want To Kiss You Everyday | Sunki</div>
+                                <div class="perf-metrics"><span class="perf-readers">37.4K leitores</span><span class="perf-rating">⭐ 3.11K</span></div>
                             </div>
                         </div>
                     </div>
@@ -361,293 +611,23 @@
         </div>
     </section>
 
-    <!-- Seção Obras -->
-    <section id="obras" class="obras">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-badge">📖 Portfolio</span>
-                <h2 class="section-title">Minhas Obras</h2>
-                <p class="section-description">Cada história é uma nova aventura</p>
-            </div>
-
-            <div class="obras-container">
-                <!-- Grade de Histórias -->
-                <div class="obras-grid-completa">
-
-                    <div class="obra-card-completa">
-                        <div class="obra-header">
-                            <div class="obra-image">
-                                <img src="https://img.wattpad.com/cover/401377655-256-k626210.jpg" alt="Capa da obra" class="obra-capa">
-                            </div>
-                            <div class="obra-info">
-                                <div class="obra-meta">
-                                    <span class="obra-year">Início:30/09/2025| Finalização: 03/10/2025| Livro físico pela editora SINGULARITY</span>
-                                    <span class="obra-genre">BL • FANFIC</span>
-                                </div>
-                                <h3>Eros Phobia | Sunki</h3>
-                                <div class="obra-stats">
-                                    <span>👁‍🗨 6.08K</span>
-                                    <span>💖 933</span>
-                                    <span>📖 6</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="obra-biografia-card">
-                            <h4>📖 Sinopse</h4>
-                            <p>Kim Sunoo, um príncipe de espírito libertino, mimado e ciente que consegue tudo que quer, nutre uma grande obsessão por um belo cavaleiro real do império. Assim como grandes figuras políticas produzem estratégias para vencer batalhas, com auxílio de consultas no tarot, Kim Sunoo busca ativamente conquistar sua paixão e vencer a guerra do amor!</p>
-
-                            <h4>✨ Sobre a História</h4>
-                            <p>Eros Phobia é uma narrativa que mergulha na intensidade das paixões, explorando os limites entre desejo e obsessão em um cenário de realeza. Combinando fantasia, romance e misticismo, a obra traz reflexões sobre poder, estratégias emocionais e a imprevisibilidade do coração</p>
-
-                            <h4>🎭 Temas Principais</h4>
-                            <ul>
-                                <li>Romance de realeza</li>
-                                <li>Obsessão e conquista</li>
-                                <li>Elementos de tarô e misticismo</li>
-                                <li>Estratégias do amor</li>
-                            </ul>
-                        </div>
-                        <a href="https://www.wattpad.com/story/401377655-eros-phobia-sunki" target="_blank" class="btn-obra">Acessar História</a>
-                    </div>
-
-
-                    <div class="obra-card-completa">
-                        <div class="obra-header">
-                            <div class="obra-image">
-                                <img src="https://img.wattpad.com/cover/324003680-100-k474511.jpg" alt="Capa da obra" class="obra-capa">
-                            </div>
-                            <div class="obra-info">
-                                <div class="obra-meta">
-                                    <span class="obra-year">Início: 13/04/2023 | Finalização: 20/01/2024 | Em breve livro físico pela editora Singularity</span>
-                                    <span class="obra-genre">BL • FANFIC</span>
-                                </div>
-                                <h3>The False Sunoo Lover | Sunki</h3>
-                                <div class="obra-stats">
-                                    <span>👁‍🗨 262K</span>
-                                    <span>💖 18.8K</span>
-                                    <span>📖 17</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="obra-biografia-card">
-                            <h4>📖 Sinopse</h4>
-                            <p>Sunoo mente que há um namorado secreto, mas quando pressionado em live alguém entra em cena, e então Nishimura Riki é conhecido como seu atual namorado.</p>
-
-                            <h4>✨ Sobre a História</h4>
-                            <p>Esta foi uma das minhas obras mais populares, explorando temas de identidade, mentiras bem-intencionadas e como às vezes o destino nos coloca exatamente onde precisamos estar. A química entre os personagens e o desenvolvimento gradual do relacionamento fake-to-real cativou milhares de leitores.</p>
-
-                            <h4>🎭 Temas Principais</h4>
-                            <ul>
-                                <li>Fake dating que se torna real</li>
-                                <li>Descoberta da sexualidade</li>
-                                <li>Pressão das redes sociais</li>
-                                <li>Amizade que vira amor</li>
-                            </ul>
-                        </div>
-                        <a href="https://www.wattpad.com/story/324003680-the-false-sunoo-lover-sunki" target="_blank" class="btn-obra">Acessar História</a>
-                    </div>
-
-                    <div class="obra-card-completa">
-                        <div class="obra-header">
-                            <div class="obra-image">
-                                <img src="https://img.wattpad.com/cover/366517295-144-k405558.jpg" alt="Capa da obra" class="obra-capa">
-                            </div>
-                            <div class="obra-info">
-                                <div class="obra-meta">
-                                    <span class="obra-year">Início: 07/04/24 | Em andamento</span>
-                                    <span class="obra-genre">BL • Romance</span>
-                                </div>
-                                <h3>Come 2 Me | Sunki</h3>
-                                <div class="obra-stats">
-                                    <span>👁‍🗨 203K</span>
-                                    <span>💖 17.8K</span>
-                                    <span>📖 27</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="obra-biografia-card">
-                            <h4>📖 Sinopse</h4>
-                            <p>Nishimura Riki é um homem de família rica, frio e de espírito jovem, sua vida amorosa se remete a uma montanha-russa, saindo diversas vezes em escândalos com subcelebridades. No ápice de seus 22 anos, seus pais tomam uma decisão, planejam um casamento arranjado. No entanto, após uma série de encontros às cegas Riki decide dar um fim, dizendo a seguinte mentira: "Eu sou GAY!" O rapaz só não contava que seus pais não só o aceitassem como passassem a apresentar homens à ele.</p>
-
-                            <h4>✨ Sobre a História</h4>
-                            <p>Uma comédia romântica que explora temas familiares, pressão social e autodescoberta. A mentira de Riki se torna o catalisador para uma jornada de autoconhecimento inesperada, com muito humor e momentos tocantes.</p>
-
-                            <h4>🎭 Destaques</h4>
-                            <ul>
-                                <li>Comédia romântica envolvente</li>
-                                <li>Dinâmica familiar complexa</li>
-                                <li>Encontros arranjados hilários</li>
-                                <li>Desenvolvimento de personagem profundo</li>
-                            </ul>
-                        </div>
-                        <a href="https://www.wattpad.com/story/366517295-come-2-me-sunki" target="_blank" class="btn-obra">Acessar História</a>
-                    </div>
-
-                    <div class="obra-card-completa">
-                        <div class="obra-header">
-                            <div class="obra-image">
-                                <img src="https://img.wattpad.com/cover/309628483-144-k548940.jpg" alt="Capa da obra" class="obra-capa">
-                            </div>
-                            <div class="obra-info">
-                                <div class="obra-meta">
-                                    <span class="obra-year">22/06/22 | One-shot</span>
-                                    <span class="obra-genre">Amizade • Descoberta</span>
-                                </div>
-                                <h3>I Want To Kiss You Everyday | Sunki</h3>
-                                <div class="obra-stats">
-                                    <span>👁‍🗨 37.4K</span>
-                                    <span>💖 3.11K</span>
-                                    <span>📖 8</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="obra-biografia-card">
-                            <h4>📖 Sinopse</h4>
-                            <p>Durante sua pequena semana de descanso, Ni-ki e Sunoo inventam um jogo onde a cada ocasião usam como desculpa para trocar alguns beijos. No início era apenas como um experimento para passar o tempo, até que passam a perceber que definitivamente significa alguma coisa.</p>
-
-                            <h4>✨ Sobre a História</h4>
-                            <p>Uma história doce e delicada sobre a transição da amizade para algo mais profundo. Explora com sensibilidade o despertar de sentimentos românticos através de momentos íntimos e jogos aparentemente inocentes.</p>
-
-                            <h4>🎭 Elementos Especiais</h4>
-                            <ul>
-                                <li>Friends to lovers clássico</li>
-                                <li>Tensão romântica gradual</li>
-                                <li>Descoberta mútua de sentimentos</li>
-                                <li>Atmosfera íntima e aconchegante</li>
-                            </ul>
-                        </div>
-                        <a href="https://www.wattpad.com/story/309628483-i-want-to-kiss-you-everyday-sunki-fic" target="_blank" class="btn-obra">Acessar História</a>
-                    </div>
-
-                    <div class="obra-card-completa">
-                        <div class="obra-header">
-                            <div class="obra-image">
-                                <img src="https://img.wattpad.com/cover/369989777-144-k309107.jpg" alt="Capa da obra" class="obra-capa">
-                            </div>
-                            <div class="obra-info">
-                                <div class="obra-meta">
-                                    <span class="obra-year">23/09/24 | Em andamento</span>
-                                    <span class="obra-genre">BL • Fantasia</span>
-                                </div>
-                                <h3>Being the Villain of Haven Valley | Sunki</h3>
-                                <div class="obra-stats">
-                                    <span>👁‍🗨 10.4K</span>
-                                    <span>💖 1.11K</span>
-                                    <span>📖 6</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="obra-biografia-card">
-                            <h4>📖 Sinopse</h4>
-                            <p>Ni-ki, um cara de escritório preso em uma vida monótona e cheia de trabalho, um dia é derrubado pela exaustão — literalmente. Após dois dias sem dormir, ele desmaia e... morre. No entanto, no momento de sua morte ele escuta uma voz robótica em seu interior, dizendo: "O sistema está sendo reiniciado." E, surpreendentemente, ele acorda dentro do jogo de fazenda que tanto ama. Mas tem um problema: ele é o "vilão" do jogo, aquele cara irritante que todos odeiam!</p>
-
-                            <h4>✨ Sobre a História</h4>
-                            <p>Uma aventura única que combina elementos de isekai, simulação de fazenda e comédia romântica. A ironia de ser o vilão em um jogo pacífico de fazenda cria situações hilariantes e tocantes.</p>
-
-                            <h4>🎭 Conceitos Únicos</h4>
-                            <ul>
-                                <li>Isekai em jogo de fazenda</li>
-                                <li>Sistema de pontuação invertido</li>
-                                <li>Vilão que não consegue ser malvado</li>
-                                <li>Romance através de gameplay</li>
-                            </ul>
-                        </div>
-                        <a href="https://www.wattpad.com/story/369989777-being-the-villain-of-haven-valley-sunki" target="_blank" class="btn-obra">Acessar História</a>
-                    </div>
-
-                    <div class="obra-card-completa">
-                        <div class="obra-header">
-                            <div class="obra-image">
-                                <img src="https://img.wattpad.com/cover/328571686-144-k631642.jpg" alt="Capa da obra" class="obra-capa">
-                            </div>
-                            <div class="obra-info">
-                                <div class="obra-meta">
-                                    <span class="obra-year">18/06/23 | Em pausa</span>
-                                    <span class="obra-genre">BL • Fantasia</span>
-                                </div>
-                                <h3>24 Day: O Silêncio Da Primeira Vez | Sunki</h3>
-                                <div class="obra-stats">
-                                    <span>👁‍🗨 6.37K</span>
-                                    <span>💖 623</span>
-                                    <span>📖 7</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="obra-biografia-card">
-                            <h4>📖 Sinopse</h4>
-                            <p>Em um mundo de cultivo, dois grandes clãs são amaldiçoados, suas linhagens totalmente opostas estão fadadas ao extermínio total — A morte de todos. Após a desgraça cair sobre as duas famílias, Kim Sunoo e Nishimura Riki são as principais vítimas de todo esse drama. Desta forma, em seu aniversário de 17 anos, Kim Sunoo se vê casando com um Nishimura.</p>
-
-                            <h4>✨ Sobre a História</h4>
-                            <p>Uma história épica de fantasia oriental que combina elementos de wuxia com romance BL. Explora temas de destino, sacrifício e como o amor pode florescer mesmo nas circunstâncias mais adversas.</p>
-
-                            <h4>🎭 Elementos Fantásticos</h4>
-                            <ul>
-                                <li>Mundo de cultivo detalhado</li>
-                                <li>Casamento arranjado por maldição</li>
-                                <li>Rivalidade entre clãs ancestrais</li>
-                                <li>Artes marciais e magia</li>
-                            </ul>
-                        </div>
-                        <a href="https://www.wattpad.com/story/328571686-24-day-o-sil%C3%AAncio-da-primeira-vez-sunki" target="_blank" class="btn-obra">Acessar História</a>
-                    </div>
-
-                    <div class="obra-card-completa">
-                        <div class="obra-header">
-                            <div class="obra-image">
-                                <img src="https://img.wattpad.com/cover/359282257-144-k879174.jpg" alt="Capa da obra" class="obra-capa">
-                            </div>
-                            <div class="obra-info">
-                                <div class="obra-meta">
-                                    <span class="obra-year">28/01/24 | Em andamento</span>
-                                    <span class="obra-genre">Romance • Drama</span>
-                                </div>
-                                <h3>Âmago | Jakehoon</h3>
-                                <div class="obra-stats">
-                                    <span>👁‍🗨 2.8K</span>
-                                    <span>💖206</span>
-                                    <span>📖 2</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="obra-biografia-card">
-                            <h4>📖 Sinopse</h4>
-                            <p>Park Sunghoon estava sofrendo por suas decepções amorosas, e depois de uma noite com álcool, seu companheiro, Sim Jaeyun concedeu-o um ombro amigo como consolo. — Uma noite de amor. Sua relação de anos vira de ponta cabeça, sua amizade ganha benefícios. No entanto, apenas escondem seus verdadeiros sentimentos.</p>
-
-                            <h4>✨ Sobre a História</h4>
-                            <p>Uma exploração madura e sensível sobre amizades complexas, sentimentos não correspondidos e como às vezes precisamos nos perder para nos encontrar. A narrativa aborda temas adultos com delicadeza e profundidade emocional.</p>
-
-                            <h4>🎭 Temas Profundos</h4>
-                            <ul>
-                                <li>Amigos com beneficios</li>
-                                <li>Sentimentos reprimidos</li>
-                                <li>Dor emocional e cura</li>
-                                <li>Relacionamentos complexos</li>
-                            </ul>
-                        </div>
-                        <a href="https://www.wattpad.com/story/359282257-%C3%A2mago-jakehoon" target="_blank" class="btn-obra">Acessar História</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Seção de Contato Profissional -->
+    <!-- Seção Contato -->
     <section id="contato" class="contact-section">
         <div class="container">
             <div class="section-header">
                 <span class="section-badge">🤝 Conexões Profissionais</span>
                 <h2 class="section-title">Vamos Construir Algo Juntos</h2>
+                <div class="section-divider"></div>
                 <p class="section-description">Conecte-se comigo através dos canais oficiais.</p>
             </div>
 
             <div class="contact-layout">
-                <!-- Perfil Profissional Expandido -->
                 <div class="professional-profile">
                     <div class="profile-card-main premium-hover">
                         <div class="particles-container">
-                            <div class="particle" style="left: 20%; animation-delay: 0s;"></div>
-                            <div class="particle" style="left: 60%; animation-delay: 2s;"></div>
-                            <div class="particle" style="left: 80%; animation-delay: 4s;"></div>
+                            <div class="particle" style="left:20%;animation-delay:0s;"></div>
+                            <div class="particle" style="left:60%;animation-delay:2s;"></div>
+                            <div class="particle" style="left:80%;animation-delay:4s;"></div>
                         </div>
                         <div class="profile-visual">
                             <div class="avatar-container">
@@ -689,14 +669,13 @@
                     </div>
                 </div>
 
-                <!-- Hub de Comunicação -->
                 <div class="communication-hub">
                     <h3 class="section-subtitle">📱 Hub de Comunicação Oficial</h3>
                     <div class="comm-channels-grid">
                         <a href="https://www.instagram.com/writer_n1co/" target="_blank" class="comm-channel priority premium-hover">
                             <div class="particles-container">
-                                <div class="particle" style="left: 10%; animation-delay: 0s;"></div>
-                                <div class="particle" style="left: 70%; animation-delay: 2s;"></div>
+                                <div class="particle" style="left:10%;animation-delay:0s;"></div>
+                                <div class="particle" style="left:70%;animation-delay:2s;"></div>
                             </div>
                             <div class="channel-header">
                                 <div class="channel-icon instagram-icon">📷</div>
@@ -706,21 +685,15 @@
                                 <h4>Instagram Oficial</h4>
                                 <p class="channel-purpose">Conteúdo visual, stories e atualizações em tempo real</p>
                                 <div class="channel-stats">
-                                    <div class="stat-item">
-                                        <span class="stat-value">3.3K</span>
-                                        <span class="stat-label">Seguidores</span>
-                                    </div>
+                                    <div class="stat-item"><span class="stat-value">3.3K</span><span class="stat-label">Seguidores</span></div>
                                 </div>
                                 <div class="channel-features">
                                     <span class="feature-tag">📸 Stories Exclusivos</span>
                                     <span class="feature-tag">🎥 Spoiler</span>
-                                    <span class="feature-tag">💬 Avisos, informações entre outros.</span>
+                                    <span class="feature-tag">💬 Avisos e informações</span>
                                 </div>
                             </div>
-                            <div class="channel-cta">
-                                <span>Seguir & Conectar</span>
-                                <span class="cta-icon">→</span>
-                            </div>
+                            <div class="channel-cta"><span>Seguir & Conectar</span><span class="cta-icon">→</span></div>
                         </a>
 
                         <a href="https://www.wattpad.com/user/nicojoshii" target="_blank" class="comm-channel main">
@@ -732,29 +705,17 @@
                                 <h4>Wattpad Oficial</h4>
                                 <p class="channel-purpose">Centro de todas as histórias, comentários e interação com leitores</p>
                                 <div class="channel-stats">
-                                    <div class="stat-item">
-                                        <span class="stat-value">350K</span>
-                                        <span class="stat-label">Leitores</span>
-                                    </div>
-                                    <div class="stat-item">
-                                        <span class="stat-value">35K</span>
-                                        <span class="stat-label">Curtidas</span>
-                                    </div>
-                                    <div class="stat-item">
-                                        <span class="stat-value">4.9</span>
-                                        <span class="stat-label">Avaliação</span>
-                                    </div>
+                                    <div class="stat-item"><span class="stat-value">350K</span><span class="stat-label">Leitores</span></div>
+                                    <div class="stat-item"><span class="stat-value">35K</span><span class="stat-label">Curtidas</span></div>
+                                    <div class="stat-item"><span class="stat-value">4.9</span><span class="stat-label">Avaliação</span></div>
                                 </div>
                                 <div class="channel-features">
                                     <span class="feature-tag">📖 Acesso Completo</span>
-                                    <span class="feature-tag">💭 Sistema de Comentários</span>
+                                    <span class="feature-tag">💭 Comentários</span>
                                     <span class="feature-tag">🔔 Notificações</span>
                                 </div>
                             </div>
-                            <div class="channel-cta">
-                                <span>Acessar Perfil</span>
-                                <span class="cta-icon">→</span>
-                            </div>
+                            <div class="channel-cta"><span>Acessar Perfil</span><span class="cta-icon">→</span></div>
                         </a>
 
                         <a href="https://www.tiktok.com/@nicojoshi" target="_blank" class="comm-channel growing">
@@ -766,14 +727,8 @@
                                 <h4>TikTok Criativo</h4>
                                 <p class="channel-purpose">Conteúdo dinâmico, dicas de escrita e bastidores criativos</p>
                                 <div class="channel-stats">
-                                    <div class="stat-item">
-                                        <span class="stat-value">15.5K</span>
-                                        <span class="stat-label">Seguidores</span>
-                                    </div>
-                                    <div class="stat-item">
-                                        <span class="stat-value">1.2M</span>
-                                        <span class="stat-label">Curtidas</span>
-                                    </div>
+                                    <div class="stat-item"><span class="stat-value">15.5K</span><span class="stat-label">Seguidores</span></div>
+                                    <div class="stat-item"><span class="stat-value">1.2M</span><span class="stat-label">Curtidas</span></div>
                                 </div>
                                 <div class="channel-features">
                                     <span class="feature-tag">🎥 Vídeos Exclusivos</span>
@@ -781,40 +736,28 @@
                                     <span class="feature-tag">🎭 Bastidores</span>
                                 </div>
                             </div>
-                            <div class="channel-cta">
-                                <span>Seguir Canal</span>
-                                <span class="cta-icon">→</span>
-                            </div>
+                            <div class="channel-cta"><span>Seguir Canal</span><span class="cta-icon">→</span></div>
                         </a>
 
-                        <a href="https://chat.whatsapp.com/G0rK9Q7VCg9D6dq16SDLuj?fbclid=PAb21jcANJQ6hleHRuA2FlbQIxMQABp54d-7HF7Ii_9EXXGIaa6978CT6-mqzezjaZRkBoQJ87RxOtyT3RtRtKfja6_aem_OmYXZXnOoByHUkehWgr0eg" target="_blank" class="comm-channel exclusive">
+                        <a href="https://chat.whatsapp.com/G0rK9Q7VCg9D6dq16SDLuj" target="_blank" class="comm-channel exclusive">
                             <div class="channel-header">
                                 <div class="channel-icon">💬</div>
                                 <div class="channel-priority">Comunidade</div>
                             </div>
                             <div class="channel-content">
                                 <h4>WhatsApp Nicoverso</h4>
-                                <p class="channel-purpose">Um lugar para reunir leitores do Nicoverso para saber das boas novas enquanto tomamos um chá ou café da tarde.</p>
+                                <p class="channel-purpose">Um lugar para reunir leitores do Nicoverso enquanto tomamos um chá ou café da tarde.</p>
                                 <div class="channel-stats">
-                                    <div class="stat-item">
-                                        <span class="stat-value">150+</span>
-                                        <span class="stat-label">Membros</span>
-                                    </div>
-                                    <div class="stat-item">
-                                        <span class="stat-value">Ativo</span>
-                                        <span class="stat-label">Status</span>
-                                    </div>
+                                    <div class="stat-item"><span class="stat-value">150+</span><span class="stat-label">Membros</span></div>
+                                    <div class="stat-item"><span class="stat-value">Ativo</span><span class="stat-label">Status</span></div>
                                 </div>
                                 <div class="channel-features">
                                     <span class="feature-tag">☕ Conversas Aconchegantes</span>
                                     <span class="feature-tag">📢 Novidades em Primeira Mão</span>
-                                    <span class="feature-tag">🦊 Comunidade Nicoverso</span>
+                                    <span class="feature-tag">🦊 Nicoverso</span>
                                 </div>
                             </div>
-                            <div class="channel-cta">
-                                <span>Entrar no Grupo</span>
-                                <span class="cta-icon">→</span>
-                            </div>
+                            <div class="channel-cta"><span>Entrar no Grupo</span><span class="cta-icon">→</span></div>
                         </a>
                     </div>
                 </div>
@@ -822,7 +765,6 @@
         </div>
     </section>
 
-    <!-- Footer Simplificado -->
     <footer class="footer-simple">
         <div class="container">
             <div class="footer-simple-content">
@@ -837,6 +779,7 @@
             </div>
         </div>
     </footer>
+
     <script src="script.js"></script>
 </body>
 </html>
